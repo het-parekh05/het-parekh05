@@ -2,251 +2,251 @@
   <rect width="100%" height="100%" fill="#0d1117" rx="12" />
     <g>
       <title>2026-04-18: 2 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.081129;0.089947;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="294.5" cy="112.5" r="2.5" fill="#FDE047" />
-      <circle cx="294.5" cy="112.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.080129;0.081129;0.089947" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.080129;0.081129;0.089947" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.521481;0.528889;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="278.5" cy="112.5" r="2.5" fill="#FDE047" />
+      <circle cx="278.5" cy="112.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.520481;0.521481;0.528889" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.520481;0.521481;0.528889" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-04-25: 9 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.084656;0.093474;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="310.5" cy="112.5" r="6.5" fill="#FDE047" opacity="0.25" />
-      <circle cx="310.5" cy="112.5" r="4.5" fill="#FDE047" />
-      <circle cx="310.5" cy="112.5" r="5.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.083656;0.084656;0.093474" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="4.5;4.5;7.5;8.5" keyTimes="0;0.083656;0.084656;0.093474" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.524444;0.531852;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="294.5" cy="112.5" r="6.5" fill="#FDE047" opacity="0.25" />
+      <circle cx="294.5" cy="112.5" r="4.5" fill="#FDE047" />
+      <circle cx="294.5" cy="112.5" r="5.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.523444;0.524444;0.531852" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="4.5;4.5;7.5;8.5" keyTimes="0;0.523444;0.524444;0.531852" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-05-05: 3 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.112875;0.121693;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="342.5" cy="48.5" r="3.5" fill="#FDE047" />
-      <circle cx="342.5" cy="48.5" r="4.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.111875;0.112875;0.121693" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="3.5;3.5;6.5;7.5" keyTimes="0;0.111875;0.112875;0.121693" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.062222;0.069630;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="326.5" cy="48.5" r="3.5" fill="#FDE047" />
+      <circle cx="326.5" cy="48.5" r="4.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.061222;0.062222;0.069630" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="3.5;3.5;6.5;7.5" keyTimes="0;0.061222;0.062222;0.069630" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-06-24: 5 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.148148;0.156966;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="454.5" cy="64.5" r="3.5" fill="#FDE047" />
-      <circle cx="454.5" cy="64.5" r="4.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.147148;0.148148;0.156966" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="3.5;3.5;6.5;7.5" keyTimes="0;0.147148;0.148148;0.156966" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.091852;0.099259;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="438.5" cy="64.5" r="3.5" fill="#FDE047" />
+      <circle cx="438.5" cy="64.5" r="4.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.090852;0.091852;0.099259" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="3.5;3.5;6.5;7.5" keyTimes="0;0.090852;0.091852;0.099259" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-06-25: 6 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.843034;0.851852;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="454.5" cy="80.5" r="6.5" fill="#FDE047" opacity="0.25" />
-      <circle cx="454.5" cy="80.5" r="4.5" fill="#FDE047" />
-      <circle cx="454.5" cy="80.5" r="5.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.842034;0.843034;0.851852" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="4.5;4.5;7.5;8.5" keyTimes="0;0.842034;0.843034;0.851852" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.094815;0.102222;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="438.5" cy="80.5" r="6.5" fill="#FDE047" opacity="0.25" />
+      <circle cx="438.5" cy="80.5" r="4.5" fill="#FDE047" />
+      <circle cx="438.5" cy="80.5" r="5.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.093815;0.094815;0.102222" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="4.5;4.5;7.5;8.5" keyTimes="0;0.093815;0.094815;0.102222" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-08-13: 37 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.232804;0.241623;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="566.5" cy="80.5" r="8.5" fill="#FDE047" opacity="0.25" />
-      <circle cx="566.5" cy="80.5" r="5.5" fill="#FDE047" />
-      <circle cx="566.5" cy="80.5" r="6.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.231804;0.232804;0.241623" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="5.5;5.5;8.5;9.5" keyTimes="0;0.231804;0.232804;0.241623" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.435556;0.442963;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="550.5" cy="80.5" r="8.5" fill="#FDE047" opacity="0.25" />
+      <circle cx="550.5" cy="80.5" r="5.5" fill="#FDE047" />
+      <circle cx="550.5" cy="80.5" r="6.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.434556;0.435556;0.442963" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="5.5;5.5;8.5;9.5" keyTimes="0;0.434556;0.435556;0.442963" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-08-16: 4 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.215168;0.223986;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="582.5" cy="16.5" r="3.5" fill="#FDE047" />
-      <circle cx="582.5" cy="16.5" r="4.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.214168;0.215168;0.223986" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="3.5;3.5;6.5;7.5" keyTimes="0;0.214168;0.215168;0.223986" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.651852;0.659259;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="566.5" cy="16.5" r="3.5" fill="#FDE047" />
+      <circle cx="566.5" cy="16.5" r="4.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.650852;0.651852;0.659259" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="3.5;3.5;6.5;7.5" keyTimes="0;0.650852;0.651852;0.659259" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-08-17: 2 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.190476;0.199295;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="582.5" cy="32.5" r="2.5" fill="#FDE047" />
-      <circle cx="582.5" cy="32.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.189476;0.190476;0.199295" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.189476;0.190476;0.199295" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.127407;0.134815;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="566.5" cy="32.5" r="2.5" fill="#FDE047" />
+      <circle cx="566.5" cy="32.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.126407;0.127407;0.134815" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.126407;0.127407;0.134815" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-08-18: 2 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.222222;0.231041;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="582.5" cy="48.5" r="2.5" fill="#FDE047" />
-      <circle cx="582.5" cy="48.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.221222;0.222222;0.231041" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.221222;0.222222;0.231041" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.171852;0.179259;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="566.5" cy="48.5" r="2.5" fill="#FDE047" />
+      <circle cx="566.5" cy="48.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.170852;0.171852;0.179259" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.170852;0.171852;0.179259" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-08-19: 1 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.225750;0.234568;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="582.5" cy="64.5" r="2.5" fill="#FDE047" />
-      <circle cx="582.5" cy="64.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.224750;0.225750;0.234568" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.224750;0.225750;0.234568" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.168889;0.176296;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="566.5" cy="64.5" r="2.5" fill="#FDE047" />
+      <circle cx="566.5" cy="64.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.167889;0.168889;0.176296" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.167889;0.168889;0.176296" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-08-20: 1 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.236332;0.245150;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="582.5" cy="80.5" r="2.5" fill="#FDE047" />
-      <circle cx="582.5" cy="80.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.235332;0.236332;0.245150" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.235332;0.236332;0.245150" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.165926;0.173333;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="566.5" cy="80.5" r="2.5" fill="#FDE047" />
+      <circle cx="566.5" cy="80.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.164926;0.165926;0.173333" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.164926;0.165926;0.173333" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-08-21: 2 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.239859;0.248677;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="582.5" cy="96.5" r="2.5" fill="#FDE047" />
-      <circle cx="582.5" cy="96.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.238859;0.239859;0.248677" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.238859;0.239859;0.248677" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.287407;0.294815;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="566.5" cy="96.5" r="2.5" fill="#FDE047" />
+      <circle cx="566.5" cy="96.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.286407;0.287407;0.294815" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.286407;0.287407;0.294815" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-08-22: 28 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.278660;0.287478;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="582.5" cy="112.5" r="8.5" fill="#FDE047" opacity="0.25" />
-      <circle cx="582.5" cy="112.5" r="5.5" fill="#FDE047" />
-      <circle cx="582.5" cy="112.5" r="6.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.277660;0.278660;0.287478" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="5.5;5.5;8.5;9.5" keyTimes="0;0.277660;0.278660;0.287478" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.254815;0.262222;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="566.5" cy="112.5" r="8.5" fill="#FDE047" opacity="0.25" />
+      <circle cx="566.5" cy="112.5" r="5.5" fill="#FDE047" />
+      <circle cx="566.5" cy="112.5" r="6.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.253815;0.254815;0.262222" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="5.5;5.5;8.5;9.5" keyTimes="0;0.253815;0.254815;0.262222" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-08-23: 11 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.197531;0.206349;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="598.5" cy="16.5" r="8.5" fill="#FDE047" opacity="0.25" />
-      <circle cx="598.5" cy="16.5" r="5.5" fill="#FDE047" />
-      <circle cx="598.5" cy="16.5" r="6.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.196531;0.197531;0.206349" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="5.5;5.5;8.5;9.5" keyTimes="0;0.196531;0.197531;0.206349" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.145185;0.152593;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="582.5" cy="16.5" r="8.5" fill="#FDE047" opacity="0.25" />
+      <circle cx="582.5" cy="16.5" r="5.5" fill="#FDE047" />
+      <circle cx="582.5" cy="16.5" r="6.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.144185;0.145185;0.152593" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="5.5;5.5;8.5;9.5" keyTimes="0;0.144185;0.145185;0.152593" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-08-24: 1 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.194004;0.202822;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="598.5" cy="32.5" r="2.5" fill="#FDE047" />
-      <circle cx="598.5" cy="32.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.193004;0.194004;0.202822" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.193004;0.194004;0.202822" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.130370;0.137778;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="582.5" cy="32.5" r="2.5" fill="#FDE047" />
+      <circle cx="582.5" cy="32.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.129370;0.130370;0.137778" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.129370;0.130370;0.137778" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-08-25: 1 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.352734;0.361552;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="598.5" cy="48.5" r="2.5" fill="#FDE047" />
-      <circle cx="598.5" cy="48.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.351734;0.352734;0.361552" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.351734;0.352734;0.361552" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.151111;0.158519;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="582.5" cy="48.5" r="2.5" fill="#FDE047" />
+      <circle cx="582.5" cy="48.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.150111;0.151111;0.158519" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.150111;0.151111;0.158519" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-08-26: 2 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.349206;0.358025;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="598.5" cy="64.5" r="2.5" fill="#FDE047" />
-      <circle cx="598.5" cy="64.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.348206;0.349206;0.358025" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.348206;0.349206;0.358025" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.154074;0.161481;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="582.5" cy="64.5" r="2.5" fill="#FDE047" />
+      <circle cx="582.5" cy="64.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.153074;0.154074;0.161481" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.153074;0.154074;0.161481" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-08-27: 1 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.253968;0.262787;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="598.5" cy="80.5" r="2.5" fill="#FDE047" />
-      <circle cx="598.5" cy="80.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.252968;0.253968;0.262787" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.252968;0.253968;0.262787" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.157037;0.164444;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="582.5" cy="80.5" r="2.5" fill="#FDE047" />
+      <circle cx="582.5" cy="80.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.156037;0.157037;0.164444" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.156037;0.157037;0.164444" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-08-29: 1 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.275132;0.283951;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="598.5" cy="112.5" r="2.5" fill="#FDE047" />
-      <circle cx="598.5" cy="112.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.274132;0.275132;0.283951" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.274132;0.275132;0.283951" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.251852;0.259259;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="582.5" cy="112.5" r="2.5" fill="#FDE047" />
+      <circle cx="582.5" cy="112.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.250852;0.251852;0.259259" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.250852;0.251852;0.259259" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-08-30: 1 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.201058;0.209877;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="614.5" cy="16.5" r="2.5" fill="#FDE047" />
-      <circle cx="614.5" cy="16.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.200058;0.201058;0.209877" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.200058;0.201058;0.209877" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.142222;0.149630;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="598.5" cy="16.5" r="2.5" fill="#FDE047" />
+      <circle cx="598.5" cy="16.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.141222;0.142222;0.149630" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.141222;0.142222;0.149630" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-08-31: 3 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.204586;0.213404;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="614.5" cy="32.5" r="3.5" fill="#FDE047" />
-      <circle cx="614.5" cy="32.5" r="4.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.203586;0.204586;0.213404" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="3.5;3.5;6.5;7.5" keyTimes="0;0.203586;0.204586;0.213404" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.133333;0.140741;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="598.5" cy="32.5" r="3.5" fill="#FDE047" />
+      <circle cx="598.5" cy="32.5" r="4.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.132333;0.133333;0.140741" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="3.5;3.5;6.5;7.5" keyTimes="0;0.132333;0.133333;0.140741" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-09-01: 1 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.356261;0.365079;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="614.5" cy="48.5" r="2.5" fill="#FDE047" />
-      <circle cx="614.5" cy="48.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.355261;0.356261;0.365079" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.355261;0.356261;0.365079" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.177778;0.185185;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="598.5" cy="48.5" r="2.5" fill="#FDE047" />
+      <circle cx="598.5" cy="48.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.176778;0.177778;0.185185" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.176778;0.177778;0.185185" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-09-02: 2 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.261023;0.269841;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="614.5" cy="64.5" r="2.5" fill="#FDE047" />
-      <circle cx="614.5" cy="64.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.260023;0.261023;0.269841" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.260023;0.261023;0.269841" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.204444;0.211852;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="598.5" cy="64.5" r="2.5" fill="#FDE047" />
+      <circle cx="598.5" cy="64.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.203444;0.204444;0.211852" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.203444;0.204444;0.211852" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-09-03: 2 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.257496;0.266314;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="614.5" cy="80.5" r="2.5" fill="#FDE047" />
-      <circle cx="614.5" cy="80.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.256496;0.257496;0.266314" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.256496;0.257496;0.266314" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.160000;0.167407;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="598.5" cy="80.5" r="2.5" fill="#FDE047" />
+      <circle cx="598.5" cy="80.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.159000;0.160000;0.167407" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.159000;0.160000;0.167407" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-09-04: 6 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.246914;0.255732;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="614.5" cy="96.5" r="6.5" fill="#FDE047" opacity="0.25" />
-      <circle cx="614.5" cy="96.5" r="4.5" fill="#FDE047" />
-      <circle cx="614.5" cy="96.5" r="5.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.245914;0.246914;0.255732" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="4.5;4.5;7.5;8.5" keyTimes="0;0.245914;0.246914;0.255732" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.245926;0.253333;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="598.5" cy="96.5" r="6.5" fill="#FDE047" opacity="0.25" />
+      <circle cx="598.5" cy="96.5" r="4.5" fill="#FDE047" />
+      <circle cx="598.5" cy="96.5" r="5.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.244926;0.245926;0.253333" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="4.5;4.5;7.5;8.5" keyTimes="0;0.244926;0.245926;0.253333" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-09-05: 7 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.271605;0.280423;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="614.5" cy="112.5" r="6.5" fill="#FDE047" opacity="0.25" />
-      <circle cx="614.5" cy="112.5" r="4.5" fill="#FDE047" />
-      <circle cx="614.5" cy="112.5" r="5.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.270605;0.271605;0.280423" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="4.5;4.5;7.5;8.5" keyTimes="0;0.270605;0.271605;0.280423" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.260741;0.268148;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="598.5" cy="112.5" r="6.5" fill="#FDE047" opacity="0.25" />
+      <circle cx="598.5" cy="112.5" r="4.5" fill="#FDE047" />
+      <circle cx="598.5" cy="112.5" r="5.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.259741;0.260741;0.268148" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="4.5;4.5;7.5;8.5" keyTimes="0;0.259741;0.260741;0.268148" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-09-08: 2 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.359788;0.368607;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="630.5" cy="48.5" r="2.5" fill="#FDE047" />
-      <circle cx="630.5" cy="48.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.358788;0.359788;0.368607" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.358788;0.359788;0.368607" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.198519;0.205926;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="614.5" cy="48.5" r="2.5" fill="#FDE047" />
+      <circle cx="614.5" cy="48.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.197519;0.198519;0.205926" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.197519;0.198519;0.205926" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-09-16: 1 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.338624;0.347443;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="646.5" cy="64.5" r="2.5" fill="#FDE047" />
-      <circle cx="646.5" cy="64.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.337624;0.338624;0.347443" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.337624;0.338624;0.347443" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.210370;0.217778;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="630.5" cy="64.5" r="2.5" fill="#FDE047" />
+      <circle cx="630.5" cy="64.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.209370;0.210370;0.217778" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.209370;0.210370;0.217778" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-09-22: 2 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.366843;0.375661;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="662.5" cy="48.5" r="2.5" fill="#FDE047" />
-      <circle cx="662.5" cy="48.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.365843;0.366843;0.375661" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.365843;0.366843;0.375661" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.376296;0.383704;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="646.5" cy="48.5" r="2.5" fill="#FDE047" />
+      <circle cx="646.5" cy="48.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.375296;0.376296;0.383704" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.375296;0.376296;0.383704" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-09-24: 1 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.331570;0.340388;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="662.5" cy="80.5" r="2.5" fill="#FDE047" />
-      <circle cx="662.5" cy="80.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.330570;0.331570;0.340388" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.330570;0.331570;0.340388" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.234074;0.241481;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="646.5" cy="80.5" r="2.5" fill="#FDE047" />
+      <circle cx="646.5" cy="80.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.233074;0.234074;0.241481" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.233074;0.234074;0.241481" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-09-25: 5 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.299824;0.308642;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="662.5" cy="96.5" r="3.5" fill="#FDE047" />
-      <circle cx="662.5" cy="96.5" r="4.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.298824;0.299824;0.308642" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="3.5;3.5;6.5;7.5" keyTimes="0;0.298824;0.299824;0.308642" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.308148;0.315556;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="646.5" cy="96.5" r="3.5" fill="#FDE047" />
+      <circle cx="646.5" cy="96.5" r="4.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.307148;0.308148;0.315556" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="3.5;3.5;6.5;7.5" keyTimes="0;0.307148;0.308148;0.315556" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-09-26: 12 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.296296;0.305115;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="662.5" cy="112.5" r="8.5" fill="#FDE047" opacity="0.25" />
-      <circle cx="662.5" cy="112.5" r="5.5" fill="#FDE047" />
-      <circle cx="662.5" cy="112.5" r="6.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.295296;0.296296;0.305115" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="5.5;5.5;8.5;9.5" keyTimes="0;0.295296;0.296296;0.305115" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.269630;0.277037;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="646.5" cy="112.5" r="8.5" fill="#FDE047" opacity="0.25" />
+      <circle cx="646.5" cy="112.5" r="5.5" fill="#FDE047" />
+      <circle cx="646.5" cy="112.5" r="6.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.268630;0.269630;0.277037" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="5.5;5.5;8.5;9.5" keyTimes="0;0.268630;0.269630;0.277037" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-09-27: 4 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.426808;0.435626;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="678.5" cy="16.5" r="3.5" fill="#FDE047" />
-      <circle cx="678.5" cy="16.5" r="4.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.425808;0.426808;0.435626" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="3.5;3.5;6.5;7.5" keyTimes="0;0.425808;0.426808;0.435626" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.610370;0.617778;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="662.5" cy="16.5" r="3.5" fill="#FDE047" />
+      <circle cx="662.5" cy="16.5" r="4.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.609370;0.610370;0.617778" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="3.5;3.5;6.5;7.5" keyTimes="0;0.609370;0.610370;0.617778" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-09-28: 1 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.395062;0.403880;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="678.5" cy="32.5" r="2.5" fill="#FDE047" />
-      <circle cx="678.5" cy="32.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.394062;0.395062;0.403880" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.394062;0.395062;0.403880" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.607407;0.614815;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="662.5" cy="32.5" r="2.5" fill="#FDE047" />
+      <circle cx="662.5" cy="32.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.606407;0.607407;0.614815" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.606407;0.607407;0.614815" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-10-10: 2 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.557319;0.566138;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="694.5" cy="112.5" r="2.5" fill="#FDE047" />
-      <circle cx="694.5" cy="112.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.556319;0.557319;0.566138" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.556319;0.557319;0.566138" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.340741;0.348148;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="678.5" cy="112.5" r="2.5" fill="#FDE047" />
+      <circle cx="678.5" cy="112.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.339741;0.340741;0.348148" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.339741;0.340741;0.348148" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-10-14: 1 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.317460;0.326279;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="710.5" cy="64.5" r="2.5" fill="#FDE047" />
-      <circle cx="710.5" cy="64.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.316460;0.317460;0.326279" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.316460;0.317460;0.326279" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.222222;0.229630;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="694.5" cy="64.5" r="2.5" fill="#FDE047" />
+      <circle cx="694.5" cy="64.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.221222;0.222222;0.229630" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.221222;0.222222;0.229630" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-10-26: 1 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.409171;0.417989;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="742.5" cy="32.5" r="2.5" fill="#FDE047" />
-      <circle cx="742.5" cy="32.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.408171;0.409171;0.417989" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.408171;0.409171;0.417989" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.394074;0.401481;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="726.5" cy="32.5" r="2.5" fill="#FDE047" />
+      <circle cx="726.5" cy="32.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.393074;0.394074;0.401481" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.393074;0.394074;0.401481" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-10-27: 2 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.758377;0.767196;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="742.5" cy="48.5" r="2.5" fill="#FDE047" />
-      <circle cx="742.5" cy="48.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.757377;0.758377;0.767196" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.757377;0.758377;0.767196" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.361481;0.368889;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="726.5" cy="48.5" r="2.5" fill="#FDE047" />
+      <circle cx="726.5" cy="48.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.360481;0.361481;0.368889" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.360481;0.361481;0.368889" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-10-28: 4 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.754850;0.763668;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="742.5" cy="64.5" r="3.5" fill="#FDE047" />
-      <circle cx="742.5" cy="64.5" r="4.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.753850;0.754850;0.763668" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="3.5;3.5;6.5;7.5" keyTimes="0;0.753850;0.754850;0.763668" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.358519;0.365926;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="726.5" cy="64.5" r="3.5" fill="#FDE047" />
+      <circle cx="726.5" cy="64.5" r="4.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.357519;0.358519;0.365926" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="3.5;3.5;6.5;7.5" keyTimes="0;0.357519;0.358519;0.365926" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <g>
       <title>2026-11-01: 2 contributions</title>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.472663;0.481481;1" dur="34.02s" repeatCount="indefinite" />
-      <circle cx="758.5" cy="16.5" r="2.5" fill="#FDE047" />
-      <circle cx="758.5" cy="16.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.471663;0.472663;0.481481" dur="34.02s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.471663;0.472663;0.481481" dur="34.02s" repeatCount="indefinite" />  </circle>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.820741;0.828148;1" dur="40.50s" repeatCount="indefinite" />
+      <circle cx="742.5" cy="16.5" r="2.5" fill="#FDE047" />
+      <circle cx="742.5" cy="16.5" r="3.5" fill="white" opacity="0">    <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.819741;0.820741;0.828148" dur="40.50s" repeatCount="indefinite" />    <animate attributeName="r" values="2.5;2.5;5.5;6.5" keyTimes="0;0.819741;0.820741;0.828148" dur="40.50s" repeatCount="indefinite" />  </circle>
     </g>
     <line x1="206.5" y1="88.5" x2="222.5" y2="88.5" stroke="#0284c7" stroke-width="4" stroke-linecap="round" opacity="0.45" />
     <line x1="206.5" y1="88.5" x2="222.5" y2="88.5" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" />
@@ -405,9 +405,9 @@
     
     <g>
       <path d="M 0 0 L 5 -5 A 7 7 0 1 0 5 5 Z" fill="#FFD93D">
-        <animateMotion dur="34.02s"
+        <animateMotion dur="40.50s"
           repeatCount="indefinite"
-          path="M 22.5 16.5 L 38.5 16.5 L 54.5 16.5 L 70.5 16.5 L 86.5 16.5 L 102.5 16.5 L 118.5 16.5 L 134.5 16.5 L 150.5 16.5 L 166.5 16.5 L 182.5 16.5 L 198.5 16.5 L 214.5 16.5 L 230.5 16.5 L 246.5 16.5 L 262.5 16.5 L 278.5 16.5 L 294.5 16.5 L 294.5 32.5 L 294.5 48.5 L 294.5 64.5 L 294.5 80.5 L 294.5 96.5 L 294.5 112.5 L 310.5 112.5 L 294.5 112.5 L 294.5 96.5 L 294.5 80.5 L 310.5 80.5 L 326.5 80.5 L 342.5 80.5 L 342.5 64.5 L 342.5 48.5 L 342.5 32.5 L 358.5 32.5 L 374.5 32.5 L 390.5 32.5 L 406.5 32.5 L 422.5 32.5 L 438.5 32.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5 L 438.5 64.5 L 438.5 48.5 L 438.5 32.5 L 454.5 32.5 L 470.5 32.5 L 486.5 32.5 L 502.5 32.5 L 518.5 32.5 L 534.5 32.5 L 550.5 32.5 L 566.5 32.5 L 582.5 32.5 L 598.5 32.5 L 598.5 16.5 L 614.5 16.5 L 614.5 32.5 L 598.5 32.5 L 582.5 32.5 L 582.5 16.5 L 582.5 32.5 L 582.5 48.5 L 582.5 64.5 L 566.5 64.5 L 566.5 80.5 L 582.5 80.5 L 582.5 96.5 L 598.5 96.5 L 614.5 96.5 L 598.5 96.5 L 598.5 80.5 L 614.5 80.5 L 614.5 64.5 L 614.5 80.5 L 614.5 96.5 L 614.5 112.5 L 598.5 112.5 L 582.5 112.5 L 598.5 112.5 L 614.5 112.5 L 630.5 112.5 L 646.5 112.5 L 662.5 112.5 L 662.5 96.5 L 678.5 96.5 L 694.5 96.5 L 710.5 96.5 L 710.5 80.5 L 710.5 64.5 L 694.5 64.5 L 678.5 64.5 L 662.5 64.5 L 662.5 80.5 L 646.5 80.5 L 646.5 64.5 L 630.5 64.5 L 614.5 64.5 L 598.5 64.5 L 598.5 48.5 L 614.5 48.5 L 630.5 48.5 L 646.5 48.5 L 662.5 48.5 L 646.5 48.5 L 630.5 48.5 L 614.5 48.5 L 630.5 48.5 L 646.5 48.5 L 662.5 48.5 L 678.5 48.5 L 678.5 32.5 L 694.5 32.5 L 710.5 32.5 L 726.5 32.5 L 742.5 32.5 L 726.5 32.5 L 710.5 32.5 L 694.5 32.5 L 678.5 32.5 L 678.5 16.5 L 662.5 16.5 L 646.5 16.5 L 630.5 16.5 L 614.5 16.5 L 630.5 16.5 L 646.5 16.5 L 662.5 16.5 L 678.5 16.5 L 694.5 16.5 L 710.5 16.5 L 726.5 16.5 L 742.5 16.5 L 758.5 16.5 L 742.5 16.5 L 726.5 16.5 L 710.5 16.5 L 694.5 16.5 L 678.5 16.5 L 662.5 16.5 L 646.5 16.5 L 630.5 16.5 L 614.5 16.5 L 598.5 16.5 L 598.5 32.5 L 598.5 48.5 L 582.5 48.5 L 582.5 64.5 L 582.5 80.5 L 598.5 80.5 L 614.5 80.5 L 630.5 80.5 L 646.5 80.5 L 662.5 80.5 L 678.5 80.5 L 694.5 80.5 L 694.5 96.5 L 694.5 112.5 L 678.5 112.5 L 662.5 112.5 L 646.5 112.5 L 630.5 112.5 L 614.5 112.5 L 598.5 112.5 L 582.5 112.5 L 566.5 112.5 L 550.5 112.5 L 534.5 112.5 L 518.5 112.5 L 502.5 112.5 L 486.5 112.5 L 470.5 112.5 L 454.5 112.5 L 438.5 112.5 L 422.5 112.5 L 406.5 112.5 L 390.5 112.5 L 374.5 112.5 L 358.5 112.5 L 342.5 112.5 L 326.5 112.5 L 310.5 112.5 L 294.5 112.5 L 310.5 112.5 L 326.5 112.5 L 342.5 112.5 L 358.5 112.5 L 374.5 112.5 L 390.5 112.5 L 406.5 112.5 L 422.5 112.5 L 438.5 112.5 L 454.5 112.5 L 470.5 112.5 L 486.5 112.5 L 502.5 112.5 L 518.5 112.5 L 534.5 112.5 L 550.5 112.5 L 566.5 112.5 L 582.5 112.5 L 598.5 112.5 L 614.5 112.5 L 630.5 112.5 L 646.5 112.5 L 662.5 112.5 L 678.5 112.5 L 694.5 112.5 L 710.5 112.5 L 726.5 112.5 L 742.5 112.5 L 742.5 96.5 L 742.5 80.5 L 742.5 64.5 L 742.5 48.5 L 726.5 48.5 L 710.5 48.5 L 694.5 48.5 L 678.5 48.5 L 662.5 48.5 L 646.5 48.5 L 630.5 48.5 L 614.5 48.5 L 598.5 48.5 L 582.5 48.5 L 566.5 48.5 L 550.5 48.5 L 534.5 48.5 L 534.5 32.5 L 518.5 32.5 L 502.5 32.5 L 486.5 32.5 L 470.5 32.5 L 454.5 32.5 L 438.5 32.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5 L 454.5 80.5 L 438.5 80.5 L 438.5 64.5 L 438.5 48.5 L 438.5 32.5 L 422.5 32.5 L 406.5 32.5 L 390.5 32.5 L 374.5 32.5 L 358.5 32.5 L 342.5 32.5 L 326.5 32.5 L 310.5 32.5 L 294.5 32.5 L 278.5 32.5 L 262.5 32.5 L 246.5 32.5 L 230.5 32.5 L 214.5 32.5 L 198.5 32.5 L 182.5 32.5 L 166.5 32.5 L 150.5 32.5 L 134.5 32.5 L 118.5 32.5 L 102.5 32.5 L 102.5 16.5 L 86.5 16.5 L 70.5 16.5 L 54.5 16.5 L 38.5 16.5 L 22.5 16.5"
+          path="M 22.5 16.5 L 38.5 16.5 L 54.5 16.5 L 70.5 16.5 L 86.5 16.5 L 102.5 16.5 L 118.5 16.5 L 134.5 16.5 L 150.5 16.5 L 166.5 16.5 L 182.5 16.5 L 198.5 16.5 L 214.5 16.5 L 230.5 16.5 L 246.5 16.5 L 262.5 16.5 L 278.5 16.5 L 294.5 16.5 L 294.5 32.5 L 310.5 32.5 L 326.5 32.5 L 326.5 48.5 L 342.5 48.5 L 342.5 32.5 L 358.5 32.5 L 374.5 32.5 L 390.5 32.5 L 406.5 32.5 L 422.5 32.5 L 438.5 32.5 L 438.5 48.5 L 438.5 64.5 L 438.5 80.5 L 438.5 64.5 L 438.5 48.5 L 438.5 32.5 L 454.5 32.5 L 470.5 32.5 L 486.5 32.5 L 502.5 32.5 L 518.5 32.5 L 534.5 32.5 L 550.5 32.5 L 566.5 32.5 L 582.5 32.5 L 598.5 32.5 L 582.5 32.5 L 598.5 32.5 L 598.5 16.5 L 582.5 16.5 L 582.5 32.5 L 582.5 48.5 L 582.5 64.5 L 582.5 80.5 L 598.5 80.5 L 582.5 80.5 L 566.5 80.5 L 566.5 64.5 L 566.5 48.5 L 582.5 48.5 L 598.5 48.5 L 582.5 48.5 L 582.5 32.5 L 582.5 16.5 L 598.5 16.5 L 614.5 16.5 L 614.5 32.5 L 614.5 48.5 L 598.5 48.5 L 598.5 64.5 L 614.5 64.5 L 630.5 64.5 L 646.5 64.5 L 662.5 64.5 L 678.5 64.5 L 694.5 64.5 L 678.5 64.5 L 662.5 64.5 L 646.5 64.5 L 646.5 80.5 L 630.5 80.5 L 614.5 80.5 L 598.5 80.5 L 598.5 96.5 L 582.5 96.5 L 582.5 112.5 L 566.5 112.5 L 582.5 112.5 L 598.5 112.5 L 614.5 112.5 L 630.5 112.5 L 646.5 112.5 L 630.5 112.5 L 614.5 112.5 L 598.5 112.5 L 582.5 112.5 L 566.5 112.5 L 566.5 96.5 L 566.5 112.5 L 582.5 112.5 L 598.5 112.5 L 614.5 112.5 L 630.5 112.5 L 646.5 112.5 L 646.5 96.5 L 630.5 96.5 L 614.5 96.5 L 598.5 96.5 L 582.5 96.5 L 582.5 112.5 L 598.5 112.5 L 614.5 112.5 L 630.5 112.5 L 646.5 112.5 L 662.5 112.5 L 678.5 112.5 L 694.5 112.5 L 710.5 112.5 L 726.5 112.5 L 726.5 96.5 L 726.5 80.5 L 726.5 64.5 L 726.5 48.5 L 710.5 48.5 L 694.5 48.5 L 678.5 48.5 L 662.5 48.5 L 646.5 48.5 L 662.5 48.5 L 678.5 48.5 L 694.5 48.5 L 710.5 48.5 L 726.5 48.5 L 726.5 32.5 L 726.5 48.5 L 726.5 64.5 L 710.5 64.5 L 694.5 64.5 L 678.5 64.5 L 662.5 64.5 L 646.5 64.5 L 630.5 64.5 L 614.5 64.5 L 598.5 64.5 L 582.5 64.5 L 566.5 64.5 L 550.5 64.5 L 550.5 80.5 L 534.5 80.5 L 518.5 80.5 L 502.5 80.5 L 486.5 80.5 L 486.5 64.5 L 486.5 48.5 L 486.5 32.5 L 470.5 32.5 L 454.5 32.5 L 438.5 32.5 L 438.5 48.5 L 438.5 64.5 L 438.5 48.5 L 438.5 32.5 L 422.5 32.5 L 406.5 32.5 L 390.5 32.5 L 374.5 32.5 L 358.5 32.5 L 342.5 32.5 L 326.5 32.5 L 310.5 32.5 L 294.5 32.5 L 278.5 32.5 L 278.5 48.5 L 278.5 64.5 L 278.5 80.5 L 278.5 96.5 L 278.5 112.5 L 294.5 112.5 L 310.5 112.5 L 326.5 112.5 L 342.5 112.5 L 358.5 112.5 L 374.5 112.5 L 390.5 112.5 L 406.5 112.5 L 422.5 112.5 L 438.5 112.5 L 454.5 112.5 L 470.5 112.5 L 486.5 112.5 L 502.5 112.5 L 518.5 112.5 L 534.5 112.5 L 550.5 112.5 L 566.5 112.5 L 582.5 112.5 L 598.5 112.5 L 614.5 112.5 L 614.5 96.5 L 614.5 80.5 L 630.5 80.5 L 646.5 80.5 L 662.5 80.5 L 662.5 64.5 L 662.5 48.5 L 662.5 32.5 L 662.5 16.5 L 662.5 32.5 L 646.5 32.5 L 630.5 32.5 L 614.5 32.5 L 598.5 32.5 L 582.5 32.5 L 566.5 32.5 L 550.5 32.5 L 534.5 32.5 L 518.5 32.5 L 518.5 16.5 L 534.5 16.5 L 550.5 16.5 L 566.5 16.5 L 550.5 16.5 L 534.5 16.5 L 518.5 16.5 L 502.5 16.5 L 486.5 16.5 L 470.5 16.5 L 454.5 16.5 L 438.5 16.5 L 422.5 16.5 L 406.5 16.5 L 390.5 16.5 L 374.5 16.5 L 358.5 16.5 L 358.5 32.5 L 342.5 32.5 L 326.5 32.5 L 310.5 32.5 L 294.5 32.5 L 294.5 48.5 L 294.5 64.5 L 294.5 80.5 L 294.5 96.5 L 294.5 112.5 L 310.5 112.5 L 326.5 112.5 L 342.5 112.5 L 358.5 112.5 L 374.5 112.5 L 390.5 112.5 L 406.5 112.5 L 422.5 112.5 L 438.5 112.5 L 454.5 112.5 L 470.5 112.5 L 486.5 112.5 L 502.5 112.5 L 518.5 112.5 L 534.5 112.5 L 550.5 112.5 L 566.5 112.5 L 582.5 112.5 L 598.5 112.5 L 614.5 112.5 L 614.5 96.5 L 614.5 80.5 L 630.5 80.5 L 646.5 80.5 L 662.5 80.5 L 678.5 80.5 L 678.5 64.5 L 678.5 48.5 L 678.5 32.5 L 678.5 16.5 L 694.5 16.5 L 710.5 16.5 L 726.5 16.5 L 742.5 16.5 L 726.5 16.5 L 710.5 16.5 L 694.5 16.5 L 678.5 16.5 L 662.5 16.5 L 646.5 16.5 L 630.5 16.5 L 614.5 16.5 L 598.5 16.5 L 582.5 16.5 L 582.5 32.5 L 566.5 32.5 L 550.5 32.5 L 534.5 32.5 L 518.5 32.5 L 502.5 32.5 L 486.5 32.5 L 470.5 32.5 L 454.5 32.5 L 438.5 32.5 L 422.5 32.5 L 406.5 32.5 L 390.5 32.5 L 374.5 32.5 L 358.5 32.5 L 342.5 32.5 L 326.5 32.5 L 310.5 32.5 L 294.5 32.5 L 278.5 32.5 L 262.5 32.5 L 246.5 32.5 L 230.5 32.5 L 214.5 32.5 L 198.5 32.5 L 182.5 32.5 L 166.5 32.5 L 150.5 32.5 L 134.5 32.5 L 118.5 32.5 L 102.5 32.5 L 102.5 16.5 L 86.5 16.5 L 70.5 16.5 L 54.5 16.5 L 38.5 16.5 L 22.5 16.5"
           rotate="auto" />
         <animateTransform attributeName="transform"
           type="scale"
@@ -422,13 +422,13 @@
       <path d="M -6 2 C -6 -3,-3 -5,0 -5 C 3 -5,6 -3,6 2
                L 6 6 L 4 4 L 2 6 L 0 4 L -2 6 L -4 4 L -6 6 Z"
             fill="#ff3b30">
-        <animateMotion dur="11.48s" repeatCount="indefinite" path="M 422.5 64.5 L 422.5 48.5 L 406.5 48.5 L 406.5 64.5 L 422.5 64.5 L 438.5 64.5 L 438.5 48.5 L 438.5 32.5 L 438.5 16.5 L 454.5 16.5 L 470.5 16.5 L 470.5 32.5 L 454.5 32.5 L 438.5 32.5 L 438.5 48.5 L 438.5 64.5 L 422.5 64.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 438.5 48.5 L 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 422.5 64.5 L 422.5 48.5 L 438.5 48.5 L 438.5 32.5 L 454.5 32.5 L 454.5 16.5 L 438.5 16.5 L 438.5 32.5 L 422.5 32.5 L 406.5 32.5 L 390.5 32.5 L 374.5 32.5 L 358.5 32.5 L 342.5 32.5 L 342.5 48.5 L 326.5 48.5 L 326.5 64.5 L 342.5 64.5 L 342.5 80.5 L 326.5 80.5 L 326.5 64.5 L 342.5 64.5 L 342.5 80.5 L 358.5 80.5 L 358.5 96.5 L 374.5 96.5 L 374.5 80.5 L 358.5 80.5 L 342.5 80.5 L 342.5 64.5 L 342.5 48.5 L 342.5 32.5 L 358.5 32.5 L 358.5 48.5 L 358.5 64.5 L 374.5 64.5 L 374.5 80.5 L 374.5 96.5 L 390.5 96.5 L 406.5 96.5 L 422.5 96.5 L 422.5 112.5 L 438.5 112.5 L 438.5 96.5 L 454.5 96.5 L 454.5 112.5 L 438.5 112.5 L 438.5 96.5 L 422.5 96.5 L 406.5 96.5 L 406.5 112.5 L 390.5 112.5 L 390.5 96.5 L 390.5 80.5 L 390.5 64.5 L 390.5 48.5 L 390.5 32.5 L 406.5 32.5 L 422.5 32.5 L 438.5 32.5 L 438.5 48.5 L 422.5 48.5 L 422.5 64.5" />
+        <animateMotion dur="10.96s" repeatCount="indefinite" path="M 422.5 64.5 L 406.5 64.5 L 406.5 80.5 L 422.5 80.5 L 422.5 64.5 L 422.5 48.5 L 406.5 48.5 L 406.5 64.5 L 422.5 64.5 L 422.5 80.5 L 438.5 80.5 L 454.5 80.5 L 470.5 80.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 454.5 64.5 L 438.5 64.5 L 422.5 64.5 L 422.5 48.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 454.5 64.5 L 454.5 80.5 L 438.5 80.5 L 438.5 64.5 L 422.5 64.5 L 422.5 80.5 L 406.5 80.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 422.5 64.5 L 438.5 64.5 L 454.5 64.5 L 454.5 80.5 L 470.5 80.5 L 470.5 64.5 L 454.5 64.5 L 438.5 64.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5 L 470.5 64.5 L 470.5 80.5 L 454.5 80.5 L 454.5 64.5 L 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 406.5 80.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 438.5 48.5 L 454.5 48.5 L 470.5 48.5 L 470.5 64.5 L 470.5 80.5 L 454.5 80.5 L 454.5 64.5 L 438.5 64.5 L 422.5 64.5 L 422.5 80.5 L 438.5 80.5 L 454.5 80.5 L 454.5 64.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 454.5 64.5 L 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 406.5 80.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 422.5 64.5" />
       </path>
       <circle cx="-2" cy="0" r="1.5" fill="white">
-        <animateMotion dur="11.48s" repeatCount="indefinite" path="M 422.5 64.5 L 422.5 48.5 L 406.5 48.5 L 406.5 64.5 L 422.5 64.5 L 438.5 64.5 L 438.5 48.5 L 438.5 32.5 L 438.5 16.5 L 454.5 16.5 L 470.5 16.5 L 470.5 32.5 L 454.5 32.5 L 438.5 32.5 L 438.5 48.5 L 438.5 64.5 L 422.5 64.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 438.5 48.5 L 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 422.5 64.5 L 422.5 48.5 L 438.5 48.5 L 438.5 32.5 L 454.5 32.5 L 454.5 16.5 L 438.5 16.5 L 438.5 32.5 L 422.5 32.5 L 406.5 32.5 L 390.5 32.5 L 374.5 32.5 L 358.5 32.5 L 342.5 32.5 L 342.5 48.5 L 326.5 48.5 L 326.5 64.5 L 342.5 64.5 L 342.5 80.5 L 326.5 80.5 L 326.5 64.5 L 342.5 64.5 L 342.5 80.5 L 358.5 80.5 L 358.5 96.5 L 374.5 96.5 L 374.5 80.5 L 358.5 80.5 L 342.5 80.5 L 342.5 64.5 L 342.5 48.5 L 342.5 32.5 L 358.5 32.5 L 358.5 48.5 L 358.5 64.5 L 374.5 64.5 L 374.5 80.5 L 374.5 96.5 L 390.5 96.5 L 406.5 96.5 L 422.5 96.5 L 422.5 112.5 L 438.5 112.5 L 438.5 96.5 L 454.5 96.5 L 454.5 112.5 L 438.5 112.5 L 438.5 96.5 L 422.5 96.5 L 406.5 96.5 L 406.5 112.5 L 390.5 112.5 L 390.5 96.5 L 390.5 80.5 L 390.5 64.5 L 390.5 48.5 L 390.5 32.5 L 406.5 32.5 L 422.5 32.5 L 438.5 32.5 L 438.5 48.5 L 422.5 48.5 L 422.5 64.5" />
+        <animateMotion dur="10.96s" repeatCount="indefinite" path="M 422.5 64.5 L 406.5 64.5 L 406.5 80.5 L 422.5 80.5 L 422.5 64.5 L 422.5 48.5 L 406.5 48.5 L 406.5 64.5 L 422.5 64.5 L 422.5 80.5 L 438.5 80.5 L 454.5 80.5 L 470.5 80.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 454.5 64.5 L 438.5 64.5 L 422.5 64.5 L 422.5 48.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 454.5 64.5 L 454.5 80.5 L 438.5 80.5 L 438.5 64.5 L 422.5 64.5 L 422.5 80.5 L 406.5 80.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 422.5 64.5 L 438.5 64.5 L 454.5 64.5 L 454.5 80.5 L 470.5 80.5 L 470.5 64.5 L 454.5 64.5 L 438.5 64.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5 L 470.5 64.5 L 470.5 80.5 L 454.5 80.5 L 454.5 64.5 L 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 406.5 80.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 438.5 48.5 L 454.5 48.5 L 470.5 48.5 L 470.5 64.5 L 470.5 80.5 L 454.5 80.5 L 454.5 64.5 L 438.5 64.5 L 422.5 64.5 L 422.5 80.5 L 438.5 80.5 L 454.5 80.5 L 454.5 64.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 454.5 64.5 L 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 406.5 80.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 422.5 64.5" />
       </circle>
       <circle cx="2" cy="0" r="1.5" fill="white">
-        <animateMotion dur="11.48s" repeatCount="indefinite" path="M 422.5 64.5 L 422.5 48.5 L 406.5 48.5 L 406.5 64.5 L 422.5 64.5 L 438.5 64.5 L 438.5 48.5 L 438.5 32.5 L 438.5 16.5 L 454.5 16.5 L 470.5 16.5 L 470.5 32.5 L 454.5 32.5 L 438.5 32.5 L 438.5 48.5 L 438.5 64.5 L 422.5 64.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 438.5 48.5 L 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 422.5 64.5 L 422.5 48.5 L 438.5 48.5 L 438.5 32.5 L 454.5 32.5 L 454.5 16.5 L 438.5 16.5 L 438.5 32.5 L 422.5 32.5 L 406.5 32.5 L 390.5 32.5 L 374.5 32.5 L 358.5 32.5 L 342.5 32.5 L 342.5 48.5 L 326.5 48.5 L 326.5 64.5 L 342.5 64.5 L 342.5 80.5 L 326.5 80.5 L 326.5 64.5 L 342.5 64.5 L 342.5 80.5 L 358.5 80.5 L 358.5 96.5 L 374.5 96.5 L 374.5 80.5 L 358.5 80.5 L 342.5 80.5 L 342.5 64.5 L 342.5 48.5 L 342.5 32.5 L 358.5 32.5 L 358.5 48.5 L 358.5 64.5 L 374.5 64.5 L 374.5 80.5 L 374.5 96.5 L 390.5 96.5 L 406.5 96.5 L 422.5 96.5 L 422.5 112.5 L 438.5 112.5 L 438.5 96.5 L 454.5 96.5 L 454.5 112.5 L 438.5 112.5 L 438.5 96.5 L 422.5 96.5 L 406.5 96.5 L 406.5 112.5 L 390.5 112.5 L 390.5 96.5 L 390.5 80.5 L 390.5 64.5 L 390.5 48.5 L 390.5 32.5 L 406.5 32.5 L 422.5 32.5 L 438.5 32.5 L 438.5 48.5 L 422.5 48.5 L 422.5 64.5" />
+        <animateMotion dur="10.96s" repeatCount="indefinite" path="M 422.5 64.5 L 406.5 64.5 L 406.5 80.5 L 422.5 80.5 L 422.5 64.5 L 422.5 48.5 L 406.5 48.5 L 406.5 64.5 L 422.5 64.5 L 422.5 80.5 L 438.5 80.5 L 454.5 80.5 L 470.5 80.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 454.5 64.5 L 438.5 64.5 L 422.5 64.5 L 422.5 48.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 454.5 64.5 L 454.5 80.5 L 438.5 80.5 L 438.5 64.5 L 422.5 64.5 L 422.5 80.5 L 406.5 80.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 422.5 64.5 L 438.5 64.5 L 454.5 64.5 L 454.5 80.5 L 470.5 80.5 L 470.5 64.5 L 454.5 64.5 L 438.5 64.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5 L 470.5 64.5 L 470.5 80.5 L 454.5 80.5 L 454.5 64.5 L 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 406.5 80.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 438.5 48.5 L 454.5 48.5 L 470.5 48.5 L 470.5 64.5 L 470.5 80.5 L 454.5 80.5 L 454.5 64.5 L 438.5 64.5 L 422.5 64.5 L 422.5 80.5 L 438.5 80.5 L 454.5 80.5 L 454.5 64.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 454.5 64.5 L 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 406.5 80.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 422.5 64.5" />
       </circle>
     </g>
     
@@ -436,13 +436,13 @@
       <path d="M -6 2 C -6 -3,-3 -5,0 -5 C 3 -5,6 -3,6 2
                L 6 6 L 4 4 L 2 6 L 0 4 L -2 6 L -4 4 L -6 6 Z"
             fill="#ff6bcb">
-        <animateMotion dur="16.69s" repeatCount="indefinite" path="M 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 422.5 64.5 L 438.5 64.5 L 438.5 48.5 L 438.5 32.5 L 422.5 32.5 L 406.5 32.5 L 406.5 16.5 L 422.5 16.5 L 422.5 32.5 L 406.5 32.5 L 390.5 32.5 L 374.5 32.5 L 358.5 32.5 L 358.5 48.5 L 358.5 64.5 L 374.5 64.5 L 390.5 64.5 L 390.5 80.5 L 390.5 96.5 L 406.5 96.5 L 406.5 112.5 L 390.5 112.5 L 390.5 96.5 L 374.5 96.5 L 374.5 112.5 L 390.5 112.5 L 406.5 112.5 L 422.5 112.5 L 422.5 96.5 L 406.5 96.5 L 390.5 96.5 L 390.5 80.5 L 390.5 64.5 L 390.5 48.5 L 374.5 48.5 L 358.5 48.5 L 358.5 64.5 L 374.5 64.5 L 374.5 48.5 L 358.5 48.5 L 358.5 64.5 L 374.5 64.5 L 390.5 64.5 L 390.5 80.5 L 390.5 96.5 L 406.5 96.5 L 422.5 96.5 L 438.5 96.5 L 454.5 96.5 L 470.5 96.5 L 470.5 112.5 L 454.5 112.5 L 454.5 96.5 L 438.5 96.5 L 438.5 112.5 L 454.5 112.5 L 470.5 112.5 L 470.5 96.5 L 454.5 96.5 L 454.5 112.5 L 470.5 112.5 L 486.5 112.5 L 502.5 112.5 L 518.5 112.5 L 534.5 112.5 L 550.5 112.5 L 550.5 96.5 L 534.5 96.5 L 518.5 96.5 L 518.5 80.5 L 502.5 80.5 L 486.5 80.5 L 486.5 96.5 L 486.5 112.5 L 470.5 112.5 L 454.5 112.5 L 454.5 96.5 L 470.5 96.5 L 470.5 112.5 L 486.5 112.5 L 502.5 112.5 L 518.5 112.5 L 534.5 112.5 L 550.5 112.5 L 550.5 96.5 L 566.5 96.5 L 566.5 112.5 L 582.5 112.5 L 566.5 112.5 L 550.5 112.5 L 534.5 112.5 L 518.5 112.5 L 502.5 112.5 L 486.5 112.5 L 486.5 96.5 L 486.5 80.5 L 486.5 64.5 L 486.5 48.5 L 486.5 32.5 L 470.5 32.5 L 454.5 32.5 L 438.5 32.5 L 438.5 48.5 L 438.5 64.5" />
+        <animateMotion dur="14.20s" repeatCount="indefinite" path="M 438.5 64.5 L 438.5 48.5 L 422.5 48.5 L 422.5 64.5 L 438.5 64.5 L 438.5 48.5 L 438.5 32.5 L 422.5 32.5 L 406.5 32.5 L 406.5 16.5 L 390.5 16.5 L 390.5 32.5 L 406.5 32.5 L 406.5 16.5 L 422.5 16.5 L 422.5 32.5 L 406.5 32.5 L 406.5 16.5 L 422.5 16.5 L 422.5 32.5 L 438.5 32.5 L 438.5 16.5 L 422.5 16.5 L 422.5 32.5 L 406.5 32.5 L 406.5 16.5 L 422.5 16.5 L 438.5 16.5 L 438.5 32.5 L 438.5 48.5 L 438.5 64.5 L 422.5 64.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 438.5 48.5 L 454.5 48.5 L 470.5 48.5 L 470.5 64.5 L 454.5 64.5 L 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 406.5 80.5 L 406.5 64.5 L 422.5 64.5 L 438.5 64.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5 L 438.5 64.5 L 438.5 48.5 L 422.5 48.5 L 422.5 64.5 L 406.5 64.5 L 406.5 80.5 L 422.5 80.5 L 438.5 80.5 L 438.5 64.5 L 422.5 64.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5 L 454.5 80.5 L 438.5 80.5 L 438.5 64.5 L 422.5 64.5 L 422.5 80.5 L 438.5 80.5 L 454.5 80.5 L 454.5 64.5 L 470.5 64.5 L 470.5 80.5 L 454.5 80.5 L 438.5 80.5 L 422.5 80.5 L 406.5 80.5 L 406.5 64.5 L 422.5 64.5 L 422.5 48.5 L 406.5 48.5 L 406.5 64.5 L 406.5 80.5 L 422.5 80.5 L 422.5 64.5 L 422.5 48.5 L 438.5 48.5 L 438.5 64.5" />
       </path>
       <circle cx="-2" cy="0" r="1.5" fill="white">
-        <animateMotion dur="16.69s" repeatCount="indefinite" path="M 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 422.5 64.5 L 438.5 64.5 L 438.5 48.5 L 438.5 32.5 L 422.5 32.5 L 406.5 32.5 L 406.5 16.5 L 422.5 16.5 L 422.5 32.5 L 406.5 32.5 L 390.5 32.5 L 374.5 32.5 L 358.5 32.5 L 358.5 48.5 L 358.5 64.5 L 374.5 64.5 L 390.5 64.5 L 390.5 80.5 L 390.5 96.5 L 406.5 96.5 L 406.5 112.5 L 390.5 112.5 L 390.5 96.5 L 374.5 96.5 L 374.5 112.5 L 390.5 112.5 L 406.5 112.5 L 422.5 112.5 L 422.5 96.5 L 406.5 96.5 L 390.5 96.5 L 390.5 80.5 L 390.5 64.5 L 390.5 48.5 L 374.5 48.5 L 358.5 48.5 L 358.5 64.5 L 374.5 64.5 L 374.5 48.5 L 358.5 48.5 L 358.5 64.5 L 374.5 64.5 L 390.5 64.5 L 390.5 80.5 L 390.5 96.5 L 406.5 96.5 L 422.5 96.5 L 438.5 96.5 L 454.5 96.5 L 470.5 96.5 L 470.5 112.5 L 454.5 112.5 L 454.5 96.5 L 438.5 96.5 L 438.5 112.5 L 454.5 112.5 L 470.5 112.5 L 470.5 96.5 L 454.5 96.5 L 454.5 112.5 L 470.5 112.5 L 486.5 112.5 L 502.5 112.5 L 518.5 112.5 L 534.5 112.5 L 550.5 112.5 L 550.5 96.5 L 534.5 96.5 L 518.5 96.5 L 518.5 80.5 L 502.5 80.5 L 486.5 80.5 L 486.5 96.5 L 486.5 112.5 L 470.5 112.5 L 454.5 112.5 L 454.5 96.5 L 470.5 96.5 L 470.5 112.5 L 486.5 112.5 L 502.5 112.5 L 518.5 112.5 L 534.5 112.5 L 550.5 112.5 L 550.5 96.5 L 566.5 96.5 L 566.5 112.5 L 582.5 112.5 L 566.5 112.5 L 550.5 112.5 L 534.5 112.5 L 518.5 112.5 L 502.5 112.5 L 486.5 112.5 L 486.5 96.5 L 486.5 80.5 L 486.5 64.5 L 486.5 48.5 L 486.5 32.5 L 470.5 32.5 L 454.5 32.5 L 438.5 32.5 L 438.5 48.5 L 438.5 64.5" />
+        <animateMotion dur="14.20s" repeatCount="indefinite" path="M 438.5 64.5 L 438.5 48.5 L 422.5 48.5 L 422.5 64.5 L 438.5 64.5 L 438.5 48.5 L 438.5 32.5 L 422.5 32.5 L 406.5 32.5 L 406.5 16.5 L 390.5 16.5 L 390.5 32.5 L 406.5 32.5 L 406.5 16.5 L 422.5 16.5 L 422.5 32.5 L 406.5 32.5 L 406.5 16.5 L 422.5 16.5 L 422.5 32.5 L 438.5 32.5 L 438.5 16.5 L 422.5 16.5 L 422.5 32.5 L 406.5 32.5 L 406.5 16.5 L 422.5 16.5 L 438.5 16.5 L 438.5 32.5 L 438.5 48.5 L 438.5 64.5 L 422.5 64.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 438.5 48.5 L 454.5 48.5 L 470.5 48.5 L 470.5 64.5 L 454.5 64.5 L 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 406.5 80.5 L 406.5 64.5 L 422.5 64.5 L 438.5 64.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5 L 438.5 64.5 L 438.5 48.5 L 422.5 48.5 L 422.5 64.5 L 406.5 64.5 L 406.5 80.5 L 422.5 80.5 L 438.5 80.5 L 438.5 64.5 L 422.5 64.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5 L 454.5 80.5 L 438.5 80.5 L 438.5 64.5 L 422.5 64.5 L 422.5 80.5 L 438.5 80.5 L 454.5 80.5 L 454.5 64.5 L 470.5 64.5 L 470.5 80.5 L 454.5 80.5 L 438.5 80.5 L 422.5 80.5 L 406.5 80.5 L 406.5 64.5 L 422.5 64.5 L 422.5 48.5 L 406.5 48.5 L 406.5 64.5 L 406.5 80.5 L 422.5 80.5 L 422.5 64.5 L 422.5 48.5 L 438.5 48.5 L 438.5 64.5" />
       </circle>
       <circle cx="2" cy="0" r="1.5" fill="white">
-        <animateMotion dur="16.69s" repeatCount="indefinite" path="M 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 422.5 64.5 L 438.5 64.5 L 438.5 48.5 L 438.5 32.5 L 422.5 32.5 L 406.5 32.5 L 406.5 16.5 L 422.5 16.5 L 422.5 32.5 L 406.5 32.5 L 390.5 32.5 L 374.5 32.5 L 358.5 32.5 L 358.5 48.5 L 358.5 64.5 L 374.5 64.5 L 390.5 64.5 L 390.5 80.5 L 390.5 96.5 L 406.5 96.5 L 406.5 112.5 L 390.5 112.5 L 390.5 96.5 L 374.5 96.5 L 374.5 112.5 L 390.5 112.5 L 406.5 112.5 L 422.5 112.5 L 422.5 96.5 L 406.5 96.5 L 390.5 96.5 L 390.5 80.5 L 390.5 64.5 L 390.5 48.5 L 374.5 48.5 L 358.5 48.5 L 358.5 64.5 L 374.5 64.5 L 374.5 48.5 L 358.5 48.5 L 358.5 64.5 L 374.5 64.5 L 390.5 64.5 L 390.5 80.5 L 390.5 96.5 L 406.5 96.5 L 422.5 96.5 L 438.5 96.5 L 454.5 96.5 L 470.5 96.5 L 470.5 112.5 L 454.5 112.5 L 454.5 96.5 L 438.5 96.5 L 438.5 112.5 L 454.5 112.5 L 470.5 112.5 L 470.5 96.5 L 454.5 96.5 L 454.5 112.5 L 470.5 112.5 L 486.5 112.5 L 502.5 112.5 L 518.5 112.5 L 534.5 112.5 L 550.5 112.5 L 550.5 96.5 L 534.5 96.5 L 518.5 96.5 L 518.5 80.5 L 502.5 80.5 L 486.5 80.5 L 486.5 96.5 L 486.5 112.5 L 470.5 112.5 L 454.5 112.5 L 454.5 96.5 L 470.5 96.5 L 470.5 112.5 L 486.5 112.5 L 502.5 112.5 L 518.5 112.5 L 534.5 112.5 L 550.5 112.5 L 550.5 96.5 L 566.5 96.5 L 566.5 112.5 L 582.5 112.5 L 566.5 112.5 L 550.5 112.5 L 534.5 112.5 L 518.5 112.5 L 502.5 112.5 L 486.5 112.5 L 486.5 96.5 L 486.5 80.5 L 486.5 64.5 L 486.5 48.5 L 486.5 32.5 L 470.5 32.5 L 454.5 32.5 L 438.5 32.5 L 438.5 48.5 L 438.5 64.5" />
+        <animateMotion dur="14.20s" repeatCount="indefinite" path="M 438.5 64.5 L 438.5 48.5 L 422.5 48.5 L 422.5 64.5 L 438.5 64.5 L 438.5 48.5 L 438.5 32.5 L 422.5 32.5 L 406.5 32.5 L 406.5 16.5 L 390.5 16.5 L 390.5 32.5 L 406.5 32.5 L 406.5 16.5 L 422.5 16.5 L 422.5 32.5 L 406.5 32.5 L 406.5 16.5 L 422.5 16.5 L 422.5 32.5 L 438.5 32.5 L 438.5 16.5 L 422.5 16.5 L 422.5 32.5 L 406.5 32.5 L 406.5 16.5 L 422.5 16.5 L 438.5 16.5 L 438.5 32.5 L 438.5 48.5 L 438.5 64.5 L 422.5 64.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 438.5 48.5 L 454.5 48.5 L 470.5 48.5 L 470.5 64.5 L 454.5 64.5 L 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 406.5 80.5 L 406.5 64.5 L 422.5 64.5 L 438.5 64.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5 L 438.5 64.5 L 438.5 48.5 L 422.5 48.5 L 422.5 64.5 L 406.5 64.5 L 406.5 80.5 L 422.5 80.5 L 438.5 80.5 L 438.5 64.5 L 422.5 64.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5 L 454.5 80.5 L 438.5 80.5 L 438.5 64.5 L 422.5 64.5 L 422.5 80.5 L 438.5 80.5 L 454.5 80.5 L 454.5 64.5 L 470.5 64.5 L 470.5 80.5 L 454.5 80.5 L 438.5 80.5 L 422.5 80.5 L 406.5 80.5 L 406.5 64.5 L 422.5 64.5 L 422.5 48.5 L 406.5 48.5 L 406.5 64.5 L 406.5 80.5 L 422.5 80.5 L 422.5 64.5 L 422.5 48.5 L 438.5 48.5 L 438.5 64.5" />
       </circle>
     </g>
     
@@ -450,13 +450,13 @@
       <path d="M -6 2 C -6 -3,-3 -5,0 -5 C 3 -5,6 -3,6 2
                L 6 6 L 4 4 L 2 6 L 0 4 L -2 6 L -4 4 L -6 6 Z"
             fill="#00c7ff">
-        <animateMotion dur="15.98s" repeatCount="indefinite" path="M 454.5 64.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 454.5 64.5 L 454.5 80.5 L 470.5 80.5 L 470.5 64.5 L 454.5 64.5 L 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 422.5 64.5 L 422.5 48.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 438.5 48.5 L 422.5 48.5 L 406.5 48.5 L 406.5 64.5 L 406.5 80.5 L 422.5 80.5 L 422.5 64.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 422.5 64.5 L 406.5 64.5 L 406.5 80.5 L 422.5 80.5 L 422.5 64.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 438.5 48.5 L 438.5 32.5 L 422.5 32.5 L 406.5 32.5 L 390.5 32.5 L 374.5 32.5 L 374.5 48.5 L 374.5 64.5 L 358.5 64.5 L 358.5 80.5 L 358.5 96.5 L 342.5 96.5 L 342.5 112.5 L 358.5 112.5 L 374.5 112.5 L 390.5 112.5 L 390.5 96.5 L 374.5 96.5 L 374.5 112.5 L 358.5 112.5 L 342.5 112.5 L 326.5 112.5 L 326.5 96.5 L 310.5 96.5 L 310.5 112.5 L 294.5 112.5 L 294.5 96.5 L 294.5 80.5 L 310.5 80.5 L 326.5 80.5 L 326.5 64.5 L 326.5 48.5 L 310.5 48.5 L 294.5 48.5 L 294.5 32.5 L 278.5 32.5 L 262.5 32.5 L 246.5 32.5 L 246.5 48.5 L 262.5 48.5 L 278.5 48.5 L 294.5 48.5 L 310.5 48.5 L 310.5 64.5 L 326.5 64.5 L 326.5 48.5 L 310.5 48.5 L 310.5 32.5 L 326.5 32.5 L 342.5 32.5 L 358.5 32.5 L 358.5 16.5 L 342.5 16.5 L 326.5 16.5 L 310.5 16.5 L 326.5 16.5 L 342.5 16.5 L 358.5 16.5 L 374.5 16.5 L 374.5 32.5 L 374.5 48.5 L 374.5 64.5 L 358.5 64.5 L 374.5 64.5 L 390.5 64.5 L 390.5 48.5 L 390.5 32.5 L 406.5 32.5 L 422.5 32.5 L 438.5 32.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5" />
+        <animateMotion dur="16.27s" repeatCount="indefinite" path="M 454.5 64.5 L 438.5 64.5 L 422.5 64.5 L 422.5 80.5 L 438.5 80.5 L 454.5 80.5 L 454.5 64.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 438.5 48.5 L 422.5 48.5 L 406.5 48.5 L 406.5 64.5 L 422.5 64.5 L 422.5 80.5 L 438.5 80.5 L 438.5 64.5 L 438.5 48.5 L 454.5 48.5 L 470.5 48.5 L 470.5 64.5 L 470.5 80.5 L 454.5 80.5 L 438.5 80.5 L 438.5 64.5 L 454.5 64.5 L 454.5 80.5 L 470.5 80.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 438.5 48.5 L 438.5 64.5 L 454.5 64.5 L 454.5 80.5 L 470.5 80.5 L 470.5 64.5 L 454.5 64.5 L 454.5 48.5 L 438.5 48.5 L 422.5 48.5 L 406.5 48.5 L 406.5 64.5 L 406.5 80.5 L 422.5 80.5 L 438.5 80.5 L 438.5 64.5 L 438.5 48.5 L 454.5 48.5 L 470.5 48.5 L 470.5 64.5 L 454.5 64.5 L 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 406.5 80.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 422.5 64.5 L 438.5 64.5 L 438.5 80.5 L 454.5 80.5 L 470.5 80.5 L 470.5 64.5 L 454.5 64.5 L 454.5 48.5 L 438.5 48.5 L 438.5 32.5 L 422.5 32.5 L 422.5 16.5 L 406.5 16.5 L 406.5 32.5 L 422.5 32.5 L 422.5 16.5 L 406.5 16.5 L 406.5 32.5 L 422.5 32.5 L 438.5 32.5 L 454.5 32.5 L 470.5 32.5 L 470.5 16.5 L 486.5 16.5 L 502.5 16.5 L 518.5 16.5 L 534.5 16.5 L 550.5 16.5 L 566.5 16.5 L 550.5 16.5 L 534.5 16.5 L 518.5 16.5 L 502.5 16.5 L 502.5 32.5 L 518.5 32.5 L 534.5 32.5 L 550.5 32.5 L 566.5 32.5 L 566.5 48.5 L 566.5 64.5 L 550.5 64.5 L 534.5 64.5 L 534.5 48.5 L 534.5 32.5 L 518.5 32.5 L 502.5 32.5 L 486.5 32.5 L 470.5 32.5 L 454.5 32.5 L 438.5 32.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5" />
       </path>
       <circle cx="-2" cy="0" r="1.5" fill="white">
-        <animateMotion dur="15.98s" repeatCount="indefinite" path="M 454.5 64.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 454.5 64.5 L 454.5 80.5 L 470.5 80.5 L 470.5 64.5 L 454.5 64.5 L 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 422.5 64.5 L 422.5 48.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 438.5 48.5 L 422.5 48.5 L 406.5 48.5 L 406.5 64.5 L 406.5 80.5 L 422.5 80.5 L 422.5 64.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 422.5 64.5 L 406.5 64.5 L 406.5 80.5 L 422.5 80.5 L 422.5 64.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 438.5 48.5 L 438.5 32.5 L 422.5 32.5 L 406.5 32.5 L 390.5 32.5 L 374.5 32.5 L 374.5 48.5 L 374.5 64.5 L 358.5 64.5 L 358.5 80.5 L 358.5 96.5 L 342.5 96.5 L 342.5 112.5 L 358.5 112.5 L 374.5 112.5 L 390.5 112.5 L 390.5 96.5 L 374.5 96.5 L 374.5 112.5 L 358.5 112.5 L 342.5 112.5 L 326.5 112.5 L 326.5 96.5 L 310.5 96.5 L 310.5 112.5 L 294.5 112.5 L 294.5 96.5 L 294.5 80.5 L 310.5 80.5 L 326.5 80.5 L 326.5 64.5 L 326.5 48.5 L 310.5 48.5 L 294.5 48.5 L 294.5 32.5 L 278.5 32.5 L 262.5 32.5 L 246.5 32.5 L 246.5 48.5 L 262.5 48.5 L 278.5 48.5 L 294.5 48.5 L 310.5 48.5 L 310.5 64.5 L 326.5 64.5 L 326.5 48.5 L 310.5 48.5 L 310.5 32.5 L 326.5 32.5 L 342.5 32.5 L 358.5 32.5 L 358.5 16.5 L 342.5 16.5 L 326.5 16.5 L 310.5 16.5 L 326.5 16.5 L 342.5 16.5 L 358.5 16.5 L 374.5 16.5 L 374.5 32.5 L 374.5 48.5 L 374.5 64.5 L 358.5 64.5 L 374.5 64.5 L 390.5 64.5 L 390.5 48.5 L 390.5 32.5 L 406.5 32.5 L 422.5 32.5 L 438.5 32.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5" />
+        <animateMotion dur="16.27s" repeatCount="indefinite" path="M 454.5 64.5 L 438.5 64.5 L 422.5 64.5 L 422.5 80.5 L 438.5 80.5 L 454.5 80.5 L 454.5 64.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 438.5 48.5 L 422.5 48.5 L 406.5 48.5 L 406.5 64.5 L 422.5 64.5 L 422.5 80.5 L 438.5 80.5 L 438.5 64.5 L 438.5 48.5 L 454.5 48.5 L 470.5 48.5 L 470.5 64.5 L 470.5 80.5 L 454.5 80.5 L 438.5 80.5 L 438.5 64.5 L 454.5 64.5 L 454.5 80.5 L 470.5 80.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 438.5 48.5 L 438.5 64.5 L 454.5 64.5 L 454.5 80.5 L 470.5 80.5 L 470.5 64.5 L 454.5 64.5 L 454.5 48.5 L 438.5 48.5 L 422.5 48.5 L 406.5 48.5 L 406.5 64.5 L 406.5 80.5 L 422.5 80.5 L 438.5 80.5 L 438.5 64.5 L 438.5 48.5 L 454.5 48.5 L 470.5 48.5 L 470.5 64.5 L 454.5 64.5 L 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 406.5 80.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 422.5 64.5 L 438.5 64.5 L 438.5 80.5 L 454.5 80.5 L 470.5 80.5 L 470.5 64.5 L 454.5 64.5 L 454.5 48.5 L 438.5 48.5 L 438.5 32.5 L 422.5 32.5 L 422.5 16.5 L 406.5 16.5 L 406.5 32.5 L 422.5 32.5 L 422.5 16.5 L 406.5 16.5 L 406.5 32.5 L 422.5 32.5 L 438.5 32.5 L 454.5 32.5 L 470.5 32.5 L 470.5 16.5 L 486.5 16.5 L 502.5 16.5 L 518.5 16.5 L 534.5 16.5 L 550.5 16.5 L 566.5 16.5 L 550.5 16.5 L 534.5 16.5 L 518.5 16.5 L 502.5 16.5 L 502.5 32.5 L 518.5 32.5 L 534.5 32.5 L 550.5 32.5 L 566.5 32.5 L 566.5 48.5 L 566.5 64.5 L 550.5 64.5 L 534.5 64.5 L 534.5 48.5 L 534.5 32.5 L 518.5 32.5 L 502.5 32.5 L 486.5 32.5 L 470.5 32.5 L 454.5 32.5 L 438.5 32.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5" />
       </circle>
       <circle cx="2" cy="0" r="1.5" fill="white">
-        <animateMotion dur="15.98s" repeatCount="indefinite" path="M 454.5 64.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 454.5 64.5 L 454.5 80.5 L 470.5 80.5 L 470.5 64.5 L 454.5 64.5 L 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 422.5 64.5 L 422.5 48.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 438.5 48.5 L 422.5 48.5 L 406.5 48.5 L 406.5 64.5 L 406.5 80.5 L 422.5 80.5 L 422.5 64.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 422.5 64.5 L 406.5 64.5 L 406.5 80.5 L 422.5 80.5 L 422.5 64.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 438.5 48.5 L 438.5 32.5 L 422.5 32.5 L 406.5 32.5 L 390.5 32.5 L 374.5 32.5 L 374.5 48.5 L 374.5 64.5 L 358.5 64.5 L 358.5 80.5 L 358.5 96.5 L 342.5 96.5 L 342.5 112.5 L 358.5 112.5 L 374.5 112.5 L 390.5 112.5 L 390.5 96.5 L 374.5 96.5 L 374.5 112.5 L 358.5 112.5 L 342.5 112.5 L 326.5 112.5 L 326.5 96.5 L 310.5 96.5 L 310.5 112.5 L 294.5 112.5 L 294.5 96.5 L 294.5 80.5 L 310.5 80.5 L 326.5 80.5 L 326.5 64.5 L 326.5 48.5 L 310.5 48.5 L 294.5 48.5 L 294.5 32.5 L 278.5 32.5 L 262.5 32.5 L 246.5 32.5 L 246.5 48.5 L 262.5 48.5 L 278.5 48.5 L 294.5 48.5 L 310.5 48.5 L 310.5 64.5 L 326.5 64.5 L 326.5 48.5 L 310.5 48.5 L 310.5 32.5 L 326.5 32.5 L 342.5 32.5 L 358.5 32.5 L 358.5 16.5 L 342.5 16.5 L 326.5 16.5 L 310.5 16.5 L 326.5 16.5 L 342.5 16.5 L 358.5 16.5 L 374.5 16.5 L 374.5 32.5 L 374.5 48.5 L 374.5 64.5 L 358.5 64.5 L 374.5 64.5 L 390.5 64.5 L 390.5 48.5 L 390.5 32.5 L 406.5 32.5 L 422.5 32.5 L 438.5 32.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5" />
+        <animateMotion dur="16.27s" repeatCount="indefinite" path="M 454.5 64.5 L 438.5 64.5 L 422.5 64.5 L 422.5 80.5 L 438.5 80.5 L 454.5 80.5 L 454.5 64.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 438.5 48.5 L 422.5 48.5 L 406.5 48.5 L 406.5 64.5 L 422.5 64.5 L 422.5 80.5 L 438.5 80.5 L 438.5 64.5 L 438.5 48.5 L 454.5 48.5 L 470.5 48.5 L 470.5 64.5 L 470.5 80.5 L 454.5 80.5 L 438.5 80.5 L 438.5 64.5 L 454.5 64.5 L 454.5 80.5 L 470.5 80.5 L 470.5 64.5 L 470.5 48.5 L 454.5 48.5 L 438.5 48.5 L 438.5 64.5 L 454.5 64.5 L 454.5 80.5 L 470.5 80.5 L 470.5 64.5 L 454.5 64.5 L 454.5 48.5 L 438.5 48.5 L 422.5 48.5 L 406.5 48.5 L 406.5 64.5 L 406.5 80.5 L 422.5 80.5 L 438.5 80.5 L 438.5 64.5 L 438.5 48.5 L 454.5 48.5 L 470.5 48.5 L 470.5 64.5 L 454.5 64.5 L 438.5 64.5 L 438.5 80.5 L 422.5 80.5 L 406.5 80.5 L 406.5 64.5 L 406.5 48.5 L 422.5 48.5 L 422.5 64.5 L 438.5 64.5 L 438.5 80.5 L 454.5 80.5 L 470.5 80.5 L 470.5 64.5 L 454.5 64.5 L 454.5 48.5 L 438.5 48.5 L 438.5 32.5 L 422.5 32.5 L 422.5 16.5 L 406.5 16.5 L 406.5 32.5 L 422.5 32.5 L 422.5 16.5 L 406.5 16.5 L 406.5 32.5 L 422.5 32.5 L 438.5 32.5 L 454.5 32.5 L 470.5 32.5 L 470.5 16.5 L 486.5 16.5 L 502.5 16.5 L 518.5 16.5 L 534.5 16.5 L 550.5 16.5 L 566.5 16.5 L 550.5 16.5 L 534.5 16.5 L 518.5 16.5 L 502.5 16.5 L 502.5 32.5 L 518.5 32.5 L 534.5 32.5 L 550.5 32.5 L 566.5 32.5 L 566.5 48.5 L 566.5 64.5 L 550.5 64.5 L 534.5 64.5 L 534.5 48.5 L 534.5 32.5 L 518.5 32.5 L 502.5 32.5 L 486.5 32.5 L 470.5 32.5 L 454.5 32.5 L 438.5 32.5 L 438.5 48.5 L 454.5 48.5 L 454.5 64.5" />
       </circle>
     </g>
     
@@ -464,13 +464,13 @@
       <path d="M -6 2 C -6 -3,-3 -5,0 -5 C 3 -5,6 -3,6 2
                L 6 6 L 4 4 L 2 6 L 0 4 L -2 6 L -4 4 L -6 6 Z"
             fill="#ff9500">
-        <animateMotion dur="19.32s" repeatCount="indefinite" path="M 182.5 64.5 L 182.5 48.5 L 182.5 32.5 L 166.5 32.5 L 150.5 32.5 L 150.5 48.5 L 166.5 48.5 L 166.5 32.5 L 150.5 32.5 L 134.5 32.5 L 118.5 32.5 L 118.5 16.5 L 134.5 16.5 L 150.5 16.5 L 166.5 16.5 L 182.5 16.5 L 198.5 16.5 L 214.5 16.5 L 214.5 32.5 L 230.5 32.5 L 230.5 48.5 L 214.5 48.5 L 214.5 64.5 L 198.5 64.5 L 198.5 80.5 L 182.5 80.5 L 182.5 96.5 L 182.5 112.5 L 198.5 112.5 L 214.5 112.5 L 230.5 112.5 L 246.5 112.5 L 262.5 112.5 L 262.5 96.5 L 246.5 96.5 L 230.5 96.5 L 230.5 112.5 L 246.5 112.5 L 246.5 96.5 L 262.5 96.5 L 262.5 80.5 L 246.5 80.5 L 246.5 64.5 L 262.5 64.5 L 262.5 80.5 L 262.5 96.5 L 262.5 112.5 L 246.5 112.5 L 246.5 96.5 L 262.5 96.5 L 262.5 80.5 L 246.5 80.5 L 246.5 64.5 L 230.5 64.5 L 230.5 80.5 L 246.5 80.5 L 262.5 80.5 L 262.5 96.5 L 262.5 112.5 L 278.5 112.5 L 278.5 96.5 L 262.5 96.5 L 262.5 112.5 L 278.5 112.5 L 294.5 112.5 L 310.5 112.5 L 326.5 112.5 L 342.5 112.5 L 342.5 96.5 L 326.5 96.5 L 310.5 96.5 L 310.5 112.5 L 326.5 112.5 L 326.5 96.5 L 342.5 96.5 L 342.5 112.5 L 326.5 112.5 L 310.5 112.5 L 294.5 112.5 L 278.5 112.5 L 278.5 96.5 L 278.5 80.5 L 262.5 80.5 L 246.5 80.5 L 246.5 64.5 L 262.5 64.5 L 278.5 64.5 L 278.5 48.5 L 262.5 48.5 L 246.5 48.5 L 230.5 48.5 L 230.5 32.5 L 230.5 16.5 L 214.5 16.5 L 198.5 16.5 L 198.5 32.5 L 214.5 32.5 L 214.5 16.5 L 230.5 16.5 L 230.5 32.5 L 214.5 32.5 L 214.5 16.5 L 230.5 16.5 L 230.5 32.5 L 214.5 32.5 L 198.5 32.5 L 182.5 32.5 L 166.5 32.5 L 150.5 32.5 L 134.5 32.5 L 134.5 48.5 L 150.5 48.5 L 166.5 48.5 L 182.5 48.5 L 182.5 64.5" />
+        <animateMotion dur="19.66s" repeatCount="indefinite" path="M 182.5 64.5 L 166.5 64.5 L 166.5 80.5 L 166.5 96.5 L 150.5 96.5 L 150.5 80.5 L 150.5 64.5 L 150.5 48.5 L 166.5 48.5 L 166.5 64.5 L 166.5 80.5 L 166.5 96.5 L 150.5 96.5 L 150.5 80.5 L 166.5 80.5 L 166.5 64.5 L 166.5 48.5 L 182.5 48.5 L 182.5 32.5 L 166.5 32.5 L 150.5 32.5 L 134.5 32.5 L 118.5 32.5 L 118.5 48.5 L 118.5 64.5 L 118.5 80.5 L 102.5 80.5 L 102.5 64.5 L 118.5 64.5 L 134.5 64.5 L 134.5 80.5 L 134.5 96.5 L 118.5 96.5 L 102.5 96.5 L 86.5 96.5 L 70.5 96.5 L 70.5 112.5 L 86.5 112.5 L 102.5 112.5 L 102.5 96.5 L 86.5 96.5 L 70.5 96.5 L 70.5 112.5 L 54.5 112.5 L 38.5 112.5 L 38.5 96.5 L 38.5 80.5 L 54.5 80.5 L 54.5 64.5 L 70.5 64.5 L 86.5 64.5 L 102.5 64.5 L 118.5 64.5 L 134.5 64.5 L 134.5 48.5 L 118.5 48.5 L 118.5 64.5 L 118.5 80.5 L 118.5 96.5 L 134.5 96.5 L 134.5 80.5 L 134.5 64.5 L 134.5 48.5 L 118.5 48.5 L 118.5 64.5 L 102.5 64.5 L 102.5 80.5 L 102.5 96.5 L 102.5 112.5 L 86.5 112.5 L 70.5 112.5 L 54.5 112.5 L 54.5 96.5 L 38.5 96.5 L 38.5 80.5 L 38.5 64.5 L 22.5 64.5 L 22.5 48.5 L 38.5 48.5 L 38.5 64.5 L 54.5 64.5 L 70.5 64.5 L 70.5 80.5 L 70.5 96.5 L 54.5 96.5 L 38.5 96.5 L 38.5 112.5 L 54.5 112.5 L 70.5 112.5 L 70.5 96.5 L 70.5 80.5 L 86.5 80.5 L 102.5 80.5 L 102.5 96.5 L 118.5 96.5 L 118.5 80.5 L 102.5 80.5 L 86.5 80.5 L 86.5 64.5 L 70.5 64.5 L 70.5 80.5 L 70.5 96.5 L 54.5 96.5 L 54.5 80.5 L 70.5 80.5 L 86.5 80.5 L 86.5 64.5 L 102.5 64.5 L 102.5 80.5 L 118.5 80.5 L 118.5 64.5 L 134.5 64.5 L 134.5 48.5 L 150.5 48.5 L 166.5 48.5 L 182.5 48.5 L 182.5 64.5" />
       </path>
       <circle cx="-2" cy="0" r="1.5" fill="white">
-        <animateMotion dur="19.32s" repeatCount="indefinite" path="M 182.5 64.5 L 182.5 48.5 L 182.5 32.5 L 166.5 32.5 L 150.5 32.5 L 150.5 48.5 L 166.5 48.5 L 166.5 32.5 L 150.5 32.5 L 134.5 32.5 L 118.5 32.5 L 118.5 16.5 L 134.5 16.5 L 150.5 16.5 L 166.5 16.5 L 182.5 16.5 L 198.5 16.5 L 214.5 16.5 L 214.5 32.5 L 230.5 32.5 L 230.5 48.5 L 214.5 48.5 L 214.5 64.5 L 198.5 64.5 L 198.5 80.5 L 182.5 80.5 L 182.5 96.5 L 182.5 112.5 L 198.5 112.5 L 214.5 112.5 L 230.5 112.5 L 246.5 112.5 L 262.5 112.5 L 262.5 96.5 L 246.5 96.5 L 230.5 96.5 L 230.5 112.5 L 246.5 112.5 L 246.5 96.5 L 262.5 96.5 L 262.5 80.5 L 246.5 80.5 L 246.5 64.5 L 262.5 64.5 L 262.5 80.5 L 262.5 96.5 L 262.5 112.5 L 246.5 112.5 L 246.5 96.5 L 262.5 96.5 L 262.5 80.5 L 246.5 80.5 L 246.5 64.5 L 230.5 64.5 L 230.5 80.5 L 246.5 80.5 L 262.5 80.5 L 262.5 96.5 L 262.5 112.5 L 278.5 112.5 L 278.5 96.5 L 262.5 96.5 L 262.5 112.5 L 278.5 112.5 L 294.5 112.5 L 310.5 112.5 L 326.5 112.5 L 342.5 112.5 L 342.5 96.5 L 326.5 96.5 L 310.5 96.5 L 310.5 112.5 L 326.5 112.5 L 326.5 96.5 L 342.5 96.5 L 342.5 112.5 L 326.5 112.5 L 310.5 112.5 L 294.5 112.5 L 278.5 112.5 L 278.5 96.5 L 278.5 80.5 L 262.5 80.5 L 246.5 80.5 L 246.5 64.5 L 262.5 64.5 L 278.5 64.5 L 278.5 48.5 L 262.5 48.5 L 246.5 48.5 L 230.5 48.5 L 230.5 32.5 L 230.5 16.5 L 214.5 16.5 L 198.5 16.5 L 198.5 32.5 L 214.5 32.5 L 214.5 16.5 L 230.5 16.5 L 230.5 32.5 L 214.5 32.5 L 214.5 16.5 L 230.5 16.5 L 230.5 32.5 L 214.5 32.5 L 198.5 32.5 L 182.5 32.5 L 166.5 32.5 L 150.5 32.5 L 134.5 32.5 L 134.5 48.5 L 150.5 48.5 L 166.5 48.5 L 182.5 48.5 L 182.5 64.5" />
+        <animateMotion dur="19.66s" repeatCount="indefinite" path="M 182.5 64.5 L 166.5 64.5 L 166.5 80.5 L 166.5 96.5 L 150.5 96.5 L 150.5 80.5 L 150.5 64.5 L 150.5 48.5 L 166.5 48.5 L 166.5 64.5 L 166.5 80.5 L 166.5 96.5 L 150.5 96.5 L 150.5 80.5 L 166.5 80.5 L 166.5 64.5 L 166.5 48.5 L 182.5 48.5 L 182.5 32.5 L 166.5 32.5 L 150.5 32.5 L 134.5 32.5 L 118.5 32.5 L 118.5 48.5 L 118.5 64.5 L 118.5 80.5 L 102.5 80.5 L 102.5 64.5 L 118.5 64.5 L 134.5 64.5 L 134.5 80.5 L 134.5 96.5 L 118.5 96.5 L 102.5 96.5 L 86.5 96.5 L 70.5 96.5 L 70.5 112.5 L 86.5 112.5 L 102.5 112.5 L 102.5 96.5 L 86.5 96.5 L 70.5 96.5 L 70.5 112.5 L 54.5 112.5 L 38.5 112.5 L 38.5 96.5 L 38.5 80.5 L 54.5 80.5 L 54.5 64.5 L 70.5 64.5 L 86.5 64.5 L 102.5 64.5 L 118.5 64.5 L 134.5 64.5 L 134.5 48.5 L 118.5 48.5 L 118.5 64.5 L 118.5 80.5 L 118.5 96.5 L 134.5 96.5 L 134.5 80.5 L 134.5 64.5 L 134.5 48.5 L 118.5 48.5 L 118.5 64.5 L 102.5 64.5 L 102.5 80.5 L 102.5 96.5 L 102.5 112.5 L 86.5 112.5 L 70.5 112.5 L 54.5 112.5 L 54.5 96.5 L 38.5 96.5 L 38.5 80.5 L 38.5 64.5 L 22.5 64.5 L 22.5 48.5 L 38.5 48.5 L 38.5 64.5 L 54.5 64.5 L 70.5 64.5 L 70.5 80.5 L 70.5 96.5 L 54.5 96.5 L 38.5 96.5 L 38.5 112.5 L 54.5 112.5 L 70.5 112.5 L 70.5 96.5 L 70.5 80.5 L 86.5 80.5 L 102.5 80.5 L 102.5 96.5 L 118.5 96.5 L 118.5 80.5 L 102.5 80.5 L 86.5 80.5 L 86.5 64.5 L 70.5 64.5 L 70.5 80.5 L 70.5 96.5 L 54.5 96.5 L 54.5 80.5 L 70.5 80.5 L 86.5 80.5 L 86.5 64.5 L 102.5 64.5 L 102.5 80.5 L 118.5 80.5 L 118.5 64.5 L 134.5 64.5 L 134.5 48.5 L 150.5 48.5 L 166.5 48.5 L 182.5 48.5 L 182.5 64.5" />
       </circle>
       <circle cx="2" cy="0" r="1.5" fill="white">
-        <animateMotion dur="19.32s" repeatCount="indefinite" path="M 182.5 64.5 L 182.5 48.5 L 182.5 32.5 L 166.5 32.5 L 150.5 32.5 L 150.5 48.5 L 166.5 48.5 L 166.5 32.5 L 150.5 32.5 L 134.5 32.5 L 118.5 32.5 L 118.5 16.5 L 134.5 16.5 L 150.5 16.5 L 166.5 16.5 L 182.5 16.5 L 198.5 16.5 L 214.5 16.5 L 214.5 32.5 L 230.5 32.5 L 230.5 48.5 L 214.5 48.5 L 214.5 64.5 L 198.5 64.5 L 198.5 80.5 L 182.5 80.5 L 182.5 96.5 L 182.5 112.5 L 198.5 112.5 L 214.5 112.5 L 230.5 112.5 L 246.5 112.5 L 262.5 112.5 L 262.5 96.5 L 246.5 96.5 L 230.5 96.5 L 230.5 112.5 L 246.5 112.5 L 246.5 96.5 L 262.5 96.5 L 262.5 80.5 L 246.5 80.5 L 246.5 64.5 L 262.5 64.5 L 262.5 80.5 L 262.5 96.5 L 262.5 112.5 L 246.5 112.5 L 246.5 96.5 L 262.5 96.5 L 262.5 80.5 L 246.5 80.5 L 246.5 64.5 L 230.5 64.5 L 230.5 80.5 L 246.5 80.5 L 262.5 80.5 L 262.5 96.5 L 262.5 112.5 L 278.5 112.5 L 278.5 96.5 L 262.5 96.5 L 262.5 112.5 L 278.5 112.5 L 294.5 112.5 L 310.5 112.5 L 326.5 112.5 L 342.5 112.5 L 342.5 96.5 L 326.5 96.5 L 310.5 96.5 L 310.5 112.5 L 326.5 112.5 L 326.5 96.5 L 342.5 96.5 L 342.5 112.5 L 326.5 112.5 L 310.5 112.5 L 294.5 112.5 L 278.5 112.5 L 278.5 96.5 L 278.5 80.5 L 262.5 80.5 L 246.5 80.5 L 246.5 64.5 L 262.5 64.5 L 278.5 64.5 L 278.5 48.5 L 262.5 48.5 L 246.5 48.5 L 230.5 48.5 L 230.5 32.5 L 230.5 16.5 L 214.5 16.5 L 198.5 16.5 L 198.5 32.5 L 214.5 32.5 L 214.5 16.5 L 230.5 16.5 L 230.5 32.5 L 214.5 32.5 L 214.5 16.5 L 230.5 16.5 L 230.5 32.5 L 214.5 32.5 L 198.5 32.5 L 182.5 32.5 L 166.5 32.5 L 150.5 32.5 L 134.5 32.5 L 134.5 48.5 L 150.5 48.5 L 166.5 48.5 L 182.5 48.5 L 182.5 64.5" />
+        <animateMotion dur="19.66s" repeatCount="indefinite" path="M 182.5 64.5 L 166.5 64.5 L 166.5 80.5 L 166.5 96.5 L 150.5 96.5 L 150.5 80.5 L 150.5 64.5 L 150.5 48.5 L 166.5 48.5 L 166.5 64.5 L 166.5 80.5 L 166.5 96.5 L 150.5 96.5 L 150.5 80.5 L 166.5 80.5 L 166.5 64.5 L 166.5 48.5 L 182.5 48.5 L 182.5 32.5 L 166.5 32.5 L 150.5 32.5 L 134.5 32.5 L 118.5 32.5 L 118.5 48.5 L 118.5 64.5 L 118.5 80.5 L 102.5 80.5 L 102.5 64.5 L 118.5 64.5 L 134.5 64.5 L 134.5 80.5 L 134.5 96.5 L 118.5 96.5 L 102.5 96.5 L 86.5 96.5 L 70.5 96.5 L 70.5 112.5 L 86.5 112.5 L 102.5 112.5 L 102.5 96.5 L 86.5 96.5 L 70.5 96.5 L 70.5 112.5 L 54.5 112.5 L 38.5 112.5 L 38.5 96.5 L 38.5 80.5 L 54.5 80.5 L 54.5 64.5 L 70.5 64.5 L 86.5 64.5 L 102.5 64.5 L 118.5 64.5 L 134.5 64.5 L 134.5 48.5 L 118.5 48.5 L 118.5 64.5 L 118.5 80.5 L 118.5 96.5 L 134.5 96.5 L 134.5 80.5 L 134.5 64.5 L 134.5 48.5 L 118.5 48.5 L 118.5 64.5 L 102.5 64.5 L 102.5 80.5 L 102.5 96.5 L 102.5 112.5 L 86.5 112.5 L 70.5 112.5 L 54.5 112.5 L 54.5 96.5 L 38.5 96.5 L 38.5 80.5 L 38.5 64.5 L 22.5 64.5 L 22.5 48.5 L 38.5 48.5 L 38.5 64.5 L 54.5 64.5 L 70.5 64.5 L 70.5 80.5 L 70.5 96.5 L 54.5 96.5 L 38.5 96.5 L 38.5 112.5 L 54.5 112.5 L 70.5 112.5 L 70.5 96.5 L 70.5 80.5 L 86.5 80.5 L 102.5 80.5 L 102.5 96.5 L 118.5 96.5 L 118.5 80.5 L 102.5 80.5 L 86.5 80.5 L 86.5 64.5 L 70.5 64.5 L 70.5 80.5 L 70.5 96.5 L 54.5 96.5 L 54.5 80.5 L 70.5 80.5 L 86.5 80.5 L 86.5 64.5 L 102.5 64.5 L 102.5 80.5 L 118.5 80.5 L 118.5 64.5 L 134.5 64.5 L 134.5 48.5 L 150.5 48.5 L 166.5 48.5 L 182.5 48.5 L 182.5 64.5" />
       </circle>
     </g>
   <text x="437.0" y="144" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-style="italic" font-weight="700" fill="#8b949e">Every contribution leaves a mark.</text>
